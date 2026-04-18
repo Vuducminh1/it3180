@@ -1,0 +1,15 @@
+2026-04-11T14:06:58.261648Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-04-11T14:06:58.407875Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 9.6.0) starting as process 119
+2026-04-11T14:06:58.407882Z 0 [System] [MY-015590] [Server] MySQL Server has access to 10 logical CPUs.
+2026-04-11T14:06:58.407887Z 0 [System] [MY-015590] [Server] MySQL Server has access to 8383180800 bytes of physical memory.
+2026-04-11T14:06:58.408628Z 0 [Warning] [MY-010159] [Server] Setting lower_case_table_names=2 because file system for /var/lib/mysql/ is case insensitive
+2026-04-11T14:06:58.415172Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-04-11T14:06:58.497176Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-04-11T14:06:58.633693Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-04-11T14:06:58.633727Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-04-11T14:06:58.635932Z 0 [Warning] [MY-011810] [Server] Insecure configuration for --pid-file: Location '/var/run/mysqld' in the path is accessible to all OS users. Consider choosing a different directory.
+2026-04-11T14:06:58.644544Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Socket: /var/run/mysqld/mysqlx.sock
+2026-04-11T14:06:58.644572Z 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '9.6.0'  socket: '/var/run/mysqld/mysqld.sock'  port: 0  MySQL Community Server - GPL.
+2026-04-11T14:06:59.118847Z 11 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 9.6.0).
+2026-04-11T14:07:00.198146Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 9.6.0)  MySQL Community Server - GPL.
+2026-04-11T14:07:00.198200Z 0 [System] [MY-015016] [Server] MySQL Server - end.
